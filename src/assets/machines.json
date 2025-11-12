@@ -1,0 +1,123 @@
+[
+  {
+    "id": "machine-001:feeder_housing",
+    "x": 1031.576,
+    "y": 484.819,
+    "width": 76.546,
+    "height": 29.868
+  },
+  {
+    "id": "machine-001:door_left",
+    "x": 1034.856,
+    "y": 489.797,
+    "width": 24.057,
+    "height": 24.89
+  },
+  {
+    "id": "machine-001:door_right",
+    "x": 1065.475,
+    "y": 489.797,
+    "width": 37.18,
+    "height": 24.89
+  },
+  {
+    "id": "machine-001:entry_roller_bar",
+    "x": 1015.173,
+    "y": 504.731,
+    "width": 10.935,
+    "height": 9.956
+  },
+  {
+    "id": "machine-001:belt_strip",
+    "x": 1026.108,
+    "y": 503.735,
+    "width": 98.416,
+    "height": 3.982
+  },
+
+  {
+    "id": "machine-002:tunnel_housing",
+    "x": 1135.949,
+    "y": 490.45,
+    "width": 189.325,
+    "height": 27.746
+  },
+  {
+    "id": "machine-002:door_1",
+    "x": 1137.843,
+    "y": 491.837,
+    "width": 34.078,
+    "height": 24.971
+  },
+  {
+    "id": "machine-002:door_2",
+    "x": 1175.708,
+    "y": 491.837,
+    "width": 34.078,
+    "height": 24.971
+  },
+  {
+    "id": "machine-002:door_3",
+    "x": 1213.573,
+    "y": 491.837,
+    "width": 34.078,
+    "height": 24.971
+  },
+  {
+    "id": "machine-002:door_4",
+    "x": 1251.438,
+    "y": 491.837,
+    "width": 34.078,
+    "height": 24.971
+  },
+  {
+    "id": "machine-002:door_5",
+    "x": 1289.303,
+    "y": 491.837,
+    "width": 34.078,
+    "height": 24.971
+  },
+  {
+    "id": "machine-002:top_hood",
+    "x": 1135.949,
+    "y": 490.45,
+    "width": 189.325,
+    "height": 6.936
+  },
+  {
+    "id": "machine-002:belt_strip",
+    "x": 1135.949,
+    "y": 507.097,
+    "width": 189.325,
+    "height": 4.994
+  },
+
+  {
+    "id": "machine-003:cooling_hood",
+    "x": 1348.94,
+    "y": 474.129,
+    "width": 17.137,
+    "height": 6.528
+  },
+  {
+    "id": "machine-003:accumulator",
+    "x": 1349.797,
+    "y": 481.473,
+    "width": 15.423,
+    "height": 3.264
+  },
+  {
+    "id": "machine-003:winder_A",
+    "x": 1349.797,
+    "y": 485.553,
+    "width": 6.855,
+    "height": 4.08
+  },
+  {
+    "id": "machine-003:winder_B",
+    "x": 1358.365,
+    "y": 485.553,
+    "width": 6.855,
+    "height": 4.08
+  }
+]
